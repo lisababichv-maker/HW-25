@@ -1,0 +1,36 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #eee;
+}
+
+.square {
+  width: 100px;
+  height: 100px;
+  position: absolute;
+}
+
+
+.red {
+  background: coral;
+  top: 50px;
+  left: 60px;
+  z-index: 1;
+}
+
+.green {
+  background: green;
+  top: 180px;
+  left: 200px;
+  z-index: 2;
+}
+
+.blue {
+  background: purple;
+  top: 90px;
+  left: 130px;
+  z-index: 3;
+}
